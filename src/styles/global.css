@@ -1,0 +1,56 @@
+/* CSS Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Design Tokens */
+:root {
+  --color-bg: #f0f4ff;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f5f7ff;
+  --color-primary: #6c63ff;
+  --color-primary-hover: #5a52e0;
+  --color-primary-light: #ede9ff;
+  --color-danger: #ff4d6d;
+  --color-danger-hover: #e03055;
+  --color-success: #22c55e;
+  --color-text: #1a1a2e;
+  --color-text-muted: #6b7280;
+  --color-text-done: #9ca3af;
+  --color-border: #e5e7eb;
+  --color-border-focus: #6c63ff;
+  --color-checkbox-bg: #6c63ff;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-card: 0 4px 24px rgba(108, 99, 255, 0.08);
+  --shadow-input: 0 2px 8px rgba(108, 99, 255, 0.1);
+  --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --transition: 0.18s ease;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-sans);
+  border: none;
+  outline: none;
+  background: none;
+}
+
+input, textarea {
+  font-family: var(--font-sans);
+}
+
+ul, ol {
+  list-style: none;
+}
